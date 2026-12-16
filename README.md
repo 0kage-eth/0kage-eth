@@ -66,11 +66,13 @@ This page is the single index of my public work: every audit, risk assessment, g
 | 43 | 2023-06-13 | Bankless/Earni.fi DropClaim | Airdrop | [Report](https://github.com/Cyfrin/cyfrin-audit-reports/blob/main/reports/2023-06-13-cyfrin-drop-claim-report-v2.pdf) |
 | 44 | 2023-06-01 | Sudoswap sudoAMM v2 | DEX/AMM, NFT | [Report](https://github.com/Cyfrin/cyfrin-audit-reports/blob/main/reports/2023-06-01-sudoswap-report.pdf) |
 
-# Risk Research
+# Onchain vault, market and collateral risk assessments
 
-Risk assessments, liquidity analyses, incident replays, tools and reproducible calculations. This section is new and will grow; audits above remain the bulk of the record for now.
-
-_No risk research published yet._
+| S.No | Date | Title | Published At | Link |
+| ---: | --- | --- | --- | --- |
+| 1 | 2026-11-12 | Risk analysis of Sentora PRIME vault | Substack | [Link](https://theunderwritehq.substack.com/p/risk-analysis-of-the-sentora-prime) |
+| 2 | 2026-11-27 | Risk analysis of Gauntlet USDG vault | Substack | [Link](https://theunderwritehq.substack.com/p/risk-analysis-of-gauntlet-usdg-vault) |
+| 3 | 2026-12-01 | Two Curators, One Market: Gauntlet USDG Premium and Steakhouse USDG Pro | Substack | [Link](https://theunderwritehq.substack.com/p/two-curators-one-market-gauntlet) |
 
 # Open Source Contributions
 
