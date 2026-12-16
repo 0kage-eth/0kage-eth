@@ -1,5 +1,5 @@
 # About Me
-- 👋 Hi, I'm @0kage-eth. Security researcher and private auditor at [Cyfrin](https://www.cyfrin.io/), and a risk analyst.
+- 👋 Hi, I'm @0kage-eth. Security researcher and private auditor at [Cyfrin](https://www.cyfrin.io/), and a risk analyst and author of [UnderwriteHQ](https://theunderwritehq.substack.com/).
 - 🔐 **Security.** Four-plus years auditing smart contracts across bridges, liquid staking, account abstraction, RWA and securities tokenization, stablecoins and DEXs. Every publicly disclosable report is listed below.
 - 📊 **Risk.** I study how onchain financial exposures fail, especially where DeFi liquidity, protocol controls and offchain RWA claims meet. I like following liquidity flows and asset economics: who holds what, how it is backed, how it can be redeemed, and what breaks when everyone wants out at once. The goal is to turn that evidence into limits, scenarios and monitoring conditions, not just findings.
 - 🧭 I believe in capital markets, hard money, sovereignty and the frictionless exchange of capital, ideas and culture.
@@ -79,22 +79,27 @@ _No risk research published yet._
 | 1 | [Ethereum Clear Signing ERC-7730 Registry](https://github.com/ethereum/clear-signing-erc7730-registry) | Cyfrin's clear-signing review of ERC-7730 descriptors: added 181 EAS offchain attestations (ERC-8176 schema) covering Morpho, Kiln, Lido, Ondo, 1inch, Safe, Circle and others, registered the Cyfrin auditor profile, and re-signed 135 attestations over fully resolved descriptor hashes after documenting a hashing defect in the tooling. | [#2956](https://github.com/ethereum/clear-signing-erc7730-registry/pull/2956), [#2765](https://github.com/ethereum/clear-signing-erc7730-registry/pull/2765), [#2764](https://github.com/ethereum/clear-signing-erc7730-registry/pull/2764) |
 | 2 | [MetaMask Delegation Framework](https://github.com/MetaMask/delegation-framework) | Integration test suite written during the Cyfrin audits: delegation chains of varying depth, chains with caveats, mixed-authority chains (Hybrid, MultiSig, EIP-7702), mid-chain revocation, redemption batch-size limits, and allowance-depletion cases for the ERC20 streaming and transfer-amount enforcers. | [#74](https://github.com/MetaMask/delegation-framework/pull/74) |
 
-# Governance Forum Responses
-
-_No governance responses published yet._
 
 # Blogs & Articles
 
 | S.No | Date | Title | Published At | Link |
 | ---: | --- | --- | --- | --- |
-| 1 | 2024-09-23 | 0Kage Diaries Chapter 6 — Understanding EigenLayer | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-6-understanding-eigenlayer-83fac51c8fbb) |
-| 2 | 2024-06-08 | 0Kage Diaries Chapter 5 — Hedgey Finance | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-5-hedgey-finance-4da4ade97dc7) |
-| 3 | 2024-04-07 | 0Kage Diaries Chapter 4 — Transit Finance | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-4-transit-finance-cb043307b97f) |
-| 4 | 2024-03-04 | 0Kage Diaries Chapter 3 — Barley Finance | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-3-barley-finance-180440407fda) |
-| 5 | 2024-02-25 | Hack Series Deep Dive Chapter 2 — Affine | Medium | [Link](https://medium.com/@0kage/hack-series-deep-dive-chapter-2-affine-da2d7b0bbefd) |
-| 6 | 2023-09-07 | 0Kage Diaries Chapter 1 — Enzyme Finance | Medium | [Link](https://medium.com/@0kage/hack-series-deep-dive-chapter-1-enzyme-finance-90f4d85c067e) |
+| 14 | 2026-12-15 | Review of S&P’s Steakhouse Prime USDC Vault Risk Assessment | Substack | [Link](https://theunderwritehq.substack.com/p/review-of-s-and-ps-steakhouse-prime) |
+| 13 | 2026-12-13 | A Review of S&P Vault Risk Assessment Methodology | Substack | [Link](https://theunderwritehq.substack.com/p/a-review-of-s-and-p-vault-risk-assessment) |
+| 12 | 2026-12-08 | Six Risk Lessons from December liquidations | Substack | [Link](https://theunderwritehq.substack.com/p/six-risk-lessons-from-december-liquidations) |
+| 11 | 2026-12-01 | Two Curators, One Market: Gauntlet USDG Premium and Steakhouse USDG Pro | Substack | [Link](https://theunderwritehq.substack.com/p/two-curators-one-market-gauntlet) |
+| 10 | 2026-11-27 | Risk analysis of Gauntlet USDG vault | Substack | [Link](https://theunderwritehq.substack.com/p/risk-analysis-of-gauntlet-usdg-vault) |
+| 9 | 2026-11-12 | Risk analysis of Sentora PRIME vault | Substack | [Link](https://theunderwritehq.substack.com/p/risk-analysis-of-the-sentora-prime) |
+| 8 | 2026-11-03 | Freezable assets risk to permissionless markets | Substack | [Link](https://theunderwritehq.substack.com/p/freezable-asset-risk-to-permissionless) |
+| 7 | 2026-10-23 | On-chain RWA Perps: Weekend Gaps, Reopening Prices, and Liquidation Risks | Substack | [Link]([https://medium.com/@0kage/0kage-diaries-chapter-6-understanding-eigenlayer-83fac51c8fbb](https://theunderwritehq.substack.com/p/on-chain-rwa-perps-thin-order-books)) |
+| 6 | 2024-09-23 | 0Kage Diaries Chapter 6 — Understanding EigenLayer | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-6-understanding-eigenlayer-83fac51c8fbb) |
+| 5 | 2024-06-08 | 0Kage Diaries Chapter 5 — Hedgey Finance | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-5-hedgey-finance-4da4ade97dc7) |
+| 4 | 2024-04-07 | 0Kage Diaries Chapter 4 — Transit Finance | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-4-transit-finance-cb043307b97f) |
+| 3 | 2024-03-04 | 0Kage Diaries Chapter 3 — Barley Finance | Medium | [Link](https://medium.com/@0kage/0kage-diaries-chapter-3-barley-finance-180440407fda) |
+| 2 | 2024-02-25 | Hack Series Deep Dive Chapter 2 — Affine | Medium | [Link](https://medium.com/@0kage/hack-series-deep-dive-chapter-2-affine-da2d7b0bbefd) |
+| 1 | 2023-09-07 | 0Kage Diaries Chapter 1 — Enzyme Finance | Medium | [Link](https://medium.com/@0kage/hack-series-deep-dive-chapter-1-enzyme-finance-90f4d85c067e) |
 
 # Contact Me
 - 📫 How to reach me ... mail me at 0kage.eth@gmail.com.
-- My twitter [@0kage_eth](https://x.com/0kage_eth)
-- My Medium: https://medium.com/@0kage
+- X [@0kage_eth](https://x.com/0kage_eth)
+- Substack [@UnderwriteHQ](https://theunderwritehq.substack.com/)
